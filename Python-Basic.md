@@ -2,8 +2,9 @@ https://blog.csdn.net/weixin_42232219/article/details/88801946
 
 # sum()
 1. 一行代码实现1--100之和
-* `>> range(1,4)`
- * `[1, 2, 3]`
-Test
-dfjkd
+* `>>> range(1,4)`
+* `[1, 2, 3]`
+* `>>> sum(range(1, 101))`
+* `5050`
+
 
